@@ -1,0 +1,196 @@
+{
+  "smoke": false,
+  "performance_claim": true,
+  "config": {
+    "seed": 42,
+    "embedding_dim": 128,
+    "hidden_dim": 128,
+    "dropout": 0.3,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "epochs": 15,
+    "patience": 3,
+    "gradient_clip": 1.0
+  },
+  "device": "cuda",
+  "training_rows": 107911,
+  "validation_rows": 11991,
+  "best_epoch": 4,
+  "metrics": {
+    "loss": 0.271823323075079,
+    "accuracy": 0.9158535568342924,
+    "macro_f1": 0.9158342283151734
+  },
+  "classification_report": {
+    "World": {
+      "precision": 0.9216342933690556,
+      "recall": 0.9176392130710237,
+      "f1-score": 0.9196324143692565,
+      "support": 2999.0
+    },
+    "Sports": {
+      "precision": 0.9715242881072027,
+      "recall": 0.9669889963321107,
+      "f1-score": 0.9692513368983957,
+      "support": 2999.0
+    },
+    "Business": {
+      "precision": 0.9006622516556292,
+      "recall": 0.8621955288621955,
+      "f1-score": 0.8810092055915445,
+      "support": 2997.0
+    },
+    "Sci/Tech": {
+      "precision": 0.8714693748016503,
+      "recall": 0.9165554072096128,
+      "f1-score": 0.8934439564014967,
+      "support": 2996.0
+    },
+    "accuracy": 0.9158535568342924,
+    "macro avg": {
+      "precision": 0.9163225519833845,
+      "recall": 0.9158447863687357,
+      "f1-score": 0.9158342283151734,
+      "support": 11991.0
+    },
+    "weighted avg": {
+      "precision": 0.9163363857030242,
+      "recall": 0.9158535568342924,
+      "f1-score": 0.9158456386113277,
+      "support": 11991.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      2752,
+      51,
+      90,
+      106
+    ],
+    [
+      45,
+      2900,
+      23,
+      31
+    ],
+    [
+      126,
+      19,
+      2584,
+      268
+    ],
+    [
+      63,
+      15,
+      172,
+      2746
+    ]
+  ],
+  "label_order": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "train": {
+        "loss": 0.5465121445936659,
+        "accuracy": 0.7934408911047066,
+        "macro_f1": 0.7924386289973843
+      },
+      "validation": {
+        "loss": 0.3421907659087862,
+        "accuracy": 0.8834125594195646,
+        "macro_f1": 0.88380857845983
+      }
+    },
+    {
+      "epoch": 2,
+      "train": {
+        "loss": 0.2765673971779949,
+        "accuracy": 0.9091288191194595,
+        "macro_f1": 0.9089871199584403
+      },
+      "validation": {
+        "loss": 0.29666327532701126,
+        "accuracy": 0.9056792594445834,
+        "macro_f1": 0.9059814889060518
+      }
+    },
+    {
+      "epoch": 3,
+      "train": {
+        "loss": 0.20491637450271746,
+        "accuracy": 0.9332876166470517,
+        "macro_f1": 0.9332173364742488
+      },
+      "validation": {
+        "loss": 0.27643527590361583,
+        "accuracy": 0.9093486781752982,
+        "macro_f1": 0.9090940627002948
+      }
+    },
+    {
+      "epoch": 4,
+      "train": {
+        "loss": 0.15667736340419822,
+        "accuracy": 0.9488838023927125,
+        "macro_f1": 0.9488563888091601
+      },
+      "validation": {
+        "loss": 0.271823323075079,
+        "accuracy": 0.9158535568342924,
+        "macro_f1": 0.9158342283151734
+      }
+    },
+    {
+      "epoch": 5,
+      "train": {
+        "loss": 0.11893517894996788,
+        "accuracy": 0.9614311793978371,
+        "macro_f1": 0.9614107416795972
+      },
+      "validation": {
+        "loss": 0.290683248430831,
+        "accuracy": 0.9150195980318572,
+        "macro_f1": 0.9151926530423689
+      }
+    },
+    {
+      "epoch": 6,
+      "train": {
+        "loss": 0.09011917179522112,
+        "accuracy": 0.9713467579764806,
+        "macro_f1": 0.9713417111334517
+      },
+      "validation": {
+        "loss": 0.3049482723266028,
+        "accuracy": 0.9154365774330748,
+        "macro_f1": 0.9155749913472515
+      }
+    },
+    {
+      "epoch": 7,
+      "train": {
+        "loss": 0.06631879765720428,
+        "accuracy": 0.9787417408790577,
+        "macro_f1": 0.9787409895936946
+      },
+      "validation": {
+        "loss": 0.32157345466454307,
+        "accuracy": 0.913685263947961,
+        "macro_f1": 0.9137402402390713
+      }
+    }
+  ],
+  "seconds": 129.736945472,
+  "test_evaluated": false,
+  "checkpoint_reload_verified": true,
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.6.1"
+  }
+}

@@ -4,7 +4,7 @@ NLP course project 21: classify English news texts into World, Sports, Business,
 
 ## Status
 
-Environment setup, preprocessing, the trained TF-IDF baseline, LSTM sequence preparation, the LSTM model/trainer, and a Colab notebook are implemented. Full LSTM training on Colab, final test evaluation, and the demo are pending. Local smoke runs test mechanics only.
+Environment setup, preprocessing, the trained TF-IDF baseline, LSTM sequence preparation, the LSTM model/trainer, and Colab training are complete. The full Colab checkpoint has been imported and verified locally. Final test evaluation and the demo are pending. Local smoke runs test mechanics only.
 
 ## Planned approach
 
@@ -149,4 +149,21 @@ For Colab:
 Use Colab's preinstalled CUDA-enabled PyTorch, not the Windows requirements lock. The notebook records actual runtime dependencies and source commit. Notebook cells are syntax-checked locally; remote GPU execution is not yet verified. Colab GPU availability and runtime duration are limited: see the [Colab FAQ](https://research.google.com/colaboratory/faq.html).
 
 Tests verify padding invariance, unsorted batches, gradient updates, unchanged parameters during evaluation, vocabulary matching, and Windows/Linux newline compatibility. Smoke-run scores are not valid model-comparison results; use full-run validation results for comparison with the baseline, and reserve final test evaluation until model choices are fixed.
+
+## Completed Colab run
+
+The full run selected epoch 4 and stopped after epoch 7. The imported artifacts are in `models/lstm/colab_run_20261223/` (ignored by Git). Full results are in `reports/lstm_validation.json`, with plots under `reports/figures/lstm_*`. Local CPU verification reproduced validation accuracy, macro F1 and the complete confusion matrix; the negligible loss difference is floating-point variation. See `reports/lstm_import_verification.json`.
+
+| Model | Validation accuracy | Validation macro F1 |
+|---|---:|---:|
+| TF-IDF + Logistic Regression | 92.18% | 92.17% |
+| LSTM (epoch 4) | 91.59% | 91.58% |
+
+The baseline leads by 0.59 percentage points in accuracy on this validation split. The LSTM training loss continues decreasing after epoch 4 while validation loss rises, indicating overfitting. Its largest confusion is Business predicted as Sci/Tech (268 examples). These are validation results used for model selection, not final held-out test results.
+
+To recheck the imported model:
+
+```powershell
+.\.venv\Scripts\python.exe src/verify_lstm_run.py models/lstm/colab_run_20261223
+```
 

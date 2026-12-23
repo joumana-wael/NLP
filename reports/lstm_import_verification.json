@@ -1,0 +1,18 @@
+{
+  "run_directory": "models\\lstm\\colab_run_20261223",
+  "validation_rows": 11991,
+  "best_epoch": 4,
+  "local_metrics": {
+    "loss": 0.27182331951786326,
+    "accuracy": 0.9158535568342924,
+    "macro_f1": 0.9158342283151734
+  },
+  "colab_metrics": {
+    "loss": 0.271823323075079,
+    "accuracy": 0.9158535568342924,
+    "macro_f1": 0.9158342283151734
+  },
+  "confusion_matrix_matches_colab": true,
+  "vocabulary_verified": true,
+  "test_evaluated": false
+}
