@@ -1,0 +1,11 @@
+{
+  "test_count": 14,
+  "smoke_epochs": 2,
+  "training_rows": 256,
+  "validation_rows": 128,
+  "checkpoint_reload_verified": true,
+  "test_evaluated": false,
+  "device": "cpu",
+  "notebook_validation": "All code cells compile; not executed on Colab",
+  "full_training_completed": false
+}

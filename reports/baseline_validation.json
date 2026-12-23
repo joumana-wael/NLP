@@ -1,0 +1,135 @@
+{
+  "evaluation_split": "validation",
+  "selection_metric": "macro_f1",
+  "config": {
+    "seed": 42,
+    "max_features": 50000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "C_values": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "max_iter": 500
+  },
+  "training_rows": 107911,
+  "validation_rows": 11991,
+  "vocabulary_size": 50000,
+  "experiments": [
+    {
+      "C": 0.5,
+      "accuracy": 0.9158535568342924,
+      "macro_f1": 0.9156531898070811,
+      "converged": true,
+      "iterations": [
+        78
+      ],
+      "seconds": 5.937161800044123
+    },
+    {
+      "C": 1.0,
+      "accuracy": 0.9195229755650071,
+      "macro_f1": 0.9193731442137052,
+      "converged": true,
+      "iterations": [
+        116
+      ],
+      "seconds": 8.503269999986514
+    },
+    {
+      "C": 2.0,
+      "accuracy": 0.9217746643315821,
+      "macro_f1": 0.9216805353658908,
+      "converged": true,
+      "iterations": [
+        111
+      ],
+      "seconds": 8.442755100026261
+    }
+  ],
+  "selected_C": 2.0,
+  "accuracy": 0.9217746643315821,
+  "macro_f1": 0.9216805353658908,
+  "classification_report": {
+    "World": {
+      "precision": 0.9384296091317883,
+      "recall": 0.9046348782927642,
+      "f1-score": 0.9212224108658743,
+      "support": 2999.0
+    },
+    "Sports": {
+      "precision": 0.961412688031393,
+      "recall": 0.980326775591864,
+      "f1-score": 0.9707776126795443,
+      "support": 2999.0
+    },
+    "Business": {
+      "precision": 0.8978151260504201,
+      "recall": 0.8912245578912246,
+      "f1-score": 0.8945077026121903,
+      "support": 2997.0
+    },
+    "Sci/Tech": {
+      "precision": 0.8897945875448321,
+      "recall": 0.9108811748998665,
+      "f1-score": 0.9002144153059541,
+      "support": 2996.0
+    },
+    "accuracy": 0.9217746643315821,
+    "macro avg": {
+      "precision": 0.9218630026896083,
+      "recall": 0.9217668466689298,
+      "f1-score": 0.9216805353658908,
+      "support": 11991.0
+    },
+    "weighted avg": {
+      "precision": 0.9218750367984161,
+      "recall": 0.9217746643315821,
+      "f1-score": 0.9216904381284367,
+      "support": 11991.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      2713,
+      83,
+      117,
+      86
+    ],
+    [
+      33,
+      2940,
+      12,
+      14
+    ],
+    [
+      70,
+      18,
+      2671,
+      238
+    ],
+    [
+      75,
+      17,
+      175,
+      2729
+    ]
+  ],
+  "label_order": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+  ],
+  "majority_baseline": {
+    "accuracy": 0.2501042448503044,
+    "macro_f1": 0.10003335557038025
+  },
+  "save_reload_verified": true,
+  "total_seconds": 36.41419039998436,
+  "test_evaluated": false
+}

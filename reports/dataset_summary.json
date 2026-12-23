@@ -1,0 +1,49 @@
+{
+  "dataset": "fancyzhx/ag_news",
+  "revision": "eb185aade064a813bc0b7f42de02595523103ca4",
+  "labels": {
+    "0": "World",
+    "1": "Sports",
+    "2": "Business",
+    "3": "Sci/Tech"
+  },
+  "splits": {
+    "train": {
+      "rows": 120000,
+      "class_counts": {
+        "World": 30000,
+        "Sports": 30000,
+        "Business": 30000,
+        "Sci/Tech": 30000
+      },
+      "missing_values": 0,
+      "duplicate_text_rows": 0,
+      "word_count": {
+        "min": 8,
+        "median": 37.0,
+        "p95": 53.0,
+        "max": 177
+      }
+    },
+    "test": {
+      "rows": 7600,
+      "class_counts": {
+        "World": 1900,
+        "Sports": 1900,
+        "Business": 1900,
+        "Sci/Tech": 1900
+      },
+      "missing_values": 0,
+      "duplicate_text_rows": 0,
+      "word_count": {
+        "min": 11,
+        "median": 37.0,
+        "p95": 52.0,
+        "max": 137
+      }
+    }
+  },
+  "exact_text_overlap_between_train_and_test": 0,
+  "texts_with_conflicting_labels": 0,
+  "note": "Raw official splits preserved. Duplicate handling and validation splitting are pending. No model evaluation performed."
+}

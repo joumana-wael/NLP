@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "max_features": 50000,
+  "ngram_range": [1, 2],
+  "min_df": 2,
+  "C_values": [0.5, 1.0, 2.0],
+  "max_iter": 500
+}

@@ -1,0 +1,6 @@
+{
+  "max_vocabulary_size": 30000,
+  "min_frequency": 2,
+  "length_percentile": 99,
+  "length_multiple": 8
+}

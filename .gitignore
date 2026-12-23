@@ -1,0 +1,28 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# Local configuration and temporary tools
+.env
+.env.*
+!.env.example
+.codex-tmp/
+.DS_Store
+Thumbs.db
+
+# Downloaded data and trained artifacts
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+models/*
+!models/.gitkeep
+runs/
+wandb/
+

@@ -1,0 +1,62 @@
+{
+  "config": {
+    "max_vocabulary_size": 30000,
+    "min_frequency": 2,
+    "length_percentile": 99,
+    "length_multiple": 8
+  },
+  "token_pattern": "\\w+(?:['\u2019]\\w+)*|[^\\w\\s]",
+  "lowercase": true,
+  "input": "raw text; tokenize applies clean_text once",
+  "pad_id": 0,
+  "unk_id": 1,
+  "vocabulary_size": 30000,
+  "vocabulary_sha256": "be4465f495a722dd204855a440612de3482e95db4ee8fffd1288587032d2e7a7",
+  "max_length": 104,
+  "padding": "right",
+  "truncation": "right",
+  "label_names": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+  ],
+  "fit_split": "train",
+  "training_length_percentile_value": 99,
+  "splits": {
+    "train": {
+      "rows": 107911,
+      "shape": [
+        107911,
+        104
+      ],
+      "truncated_documents": 823,
+      "unknown_tokens_after_truncation": 54215,
+      "unknown_token_rate_after_truncation": 0.010883237505706097,
+      "source_parquet_sha256": "95114e47b94c9e314a04260e85d458cb5d0b9c2bba9738837ab100061a983c71"
+    },
+    "validation": {
+      "rows": 11991,
+      "shape": [
+        11991,
+        104
+      ],
+      "truncated_documents": 82,
+      "unknown_tokens_after_truncation": 7626,
+      "unknown_token_rate_after_truncation": 0.013770910982057728,
+      "source_parquet_sha256": "5bc623f1f05d20f6b785c8556ebaf4632b004006f8d7126ba57ca98181dac5fc"
+    },
+    "test": {
+      "rows": 7600,
+      "shape": [
+        7600,
+        104
+      ],
+      "truncated_documents": 48,
+      "unknown_tokens_after_truncation": 4972,
+      "unknown_token_rate_after_truncation": 0.014285591148220192,
+      "source_parquet_sha256": "a357ebc4f0f0d952d33fd73262525b51f6aeeea3d3ffc5352a10d78f06c28d12"
+    }
+  },
+  "note": "Test encoded using fixed training-derived settings; no model evaluation or test-driven tuning. Saved arrays verified by reload. Near-duplicate detection not performed."
+}
